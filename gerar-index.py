@@ -26,10 +26,12 @@ if len(args) != 1:
 
 src = open(args[0], encoding='utf-8').read()
 if rotulo:
-    velho = 'Versão 6.6.1 · uso pessoal'
-    if src.count(velho) != 1:
-        sys.exit('Rótulo do menu não encontrado (o texto "%s" deve aparecer 1 vez). Ajuste o script.' % velho)
-    src = src.replace(velho, 'Versão %s · uso pessoal' % rotulo)
+    # 6.8 (10B): o menu escreve "Versão <GAME_VER> · uso pessoal" (o número vem do jogo); troca só o do menu (class="ver")
+    import re
+    achados = re.findall(r'class="ver">Versão [^<·]+ · uso pessoal', src)
+    if len(achados) != 1:
+        sys.exit('Rótulo do menu não encontrado (class="ver">Versão … · uso pessoal deve aparecer 1 vez; achados: %d). Ajuste o script.' % len(achados))
+    src = src.replace(achados[0], 'class="ver">Versão %s · uso pessoal' % rotulo)
 
 build = hashlib.sha1(src.encode('utf-8')).hexdigest()[:12]
 
@@ -73,13 +75,14 @@ TAIL = r'''
     if(!nov||!nov.versao||ls(CHAVE)===nov.versao)return;
     var fundo=el('div','position:fixed;inset:0;z-index:99998;background:rgba(5,10,18,.72);display:flex;align-items:center;justify-content:center;padding:16px;padding-top:max(16px,env(safe-area-inset-top));padding-bottom:max(16px,env(safe-area-inset-bottom));font-family:Barlow,system-ui,sans-serif');
     fundo.setAttribute('role','dialog');fundo.setAttribute('aria-modal','true');
-    var cx=el('div','max-width:420px;width:100%;max-height:85vh;overflow:auto;background:#0E1A2B;color:#E6EDF7;border:1px solid #2A4366;border-radius:14px;padding:20px 18px;box-shadow:0 12px 40px rgba(0,0,0,.5)');
-    cx.appendChild(el('div','font-family:\'Barlow Condensed\',Barlow,system-ui,sans-serif;font-size:22px;font-weight:700;color:#F2C230;margin-bottom:4px',nov.titulo||'Novidades'));
-    if(nov.data)cx.appendChild(el('div','font-size:12px;color:#8FA3BF;margin-bottom:12px','Atualização de '+nov.data));
-    var ul=el('ul','margin:0 0 16px;padding-left:20px;font-size:15px;line-height:1.45');
+    // 6.8 (10B): caixa em coluna; só a lista rola e o "Entendi" fica sempre à vista (no celular, com 10 itens, ele só aparecia rolando)
+    var cx=el('div','max-width:420px;width:100%;max-height:85vh;max-height:85dvh;display:flex;flex-direction:column;background:#0E1A2B;color:#E6EDF7;border:1px solid #2A4366;border-radius:14px;padding:20px 18px 14px;box-shadow:0 12px 40px rgba(0,0,0,.5)');
+    cx.appendChild(el('div','flex:none;font-family:\'Barlow Condensed\',Barlow,system-ui,sans-serif;font-size:22px;font-weight:700;color:#F2C230;margin-bottom:4px',nov.titulo||'Novidades'));
+    if(nov.data)cx.appendChild(el('div','flex:none;font-size:12px;color:#8FA3BF;margin-bottom:12px','Atualização de '+nov.data));
+    var ul=el('ul','flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;margin:0;padding:0 6px 0 20px;font-size:15px;line-height:1.45');
     (nov.itens||[]).forEach(function(t){var li=el('li','margin-bottom:8px',t);ul.appendChild(li)});
     cx.appendChild(ul);
-    var b=el('button','display:block;width:100%;min-height:46px;border:0;border-radius:10px;background:#F2C230;color:#14201A;font-size:16px;font-weight:700;cursor:pointer','Entendi');
+    var b=el('button','flex:none;display:block;width:100%;min-height:46px;margin-top:12px;border:0;border-radius:10px;background:#F2C230;color:#14201A;font-size:16px;font-weight:700;cursor:pointer','Entendi');
     b.onclick=function(){ls(CHAVE,nov.versao);fundo.remove()};
     cx.appendChild(b);fundo.appendChild(cx);document.body.appendChild(fundo);
   }

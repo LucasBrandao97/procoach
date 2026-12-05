@@ -1,17 +1,18 @@
 {
-  "versao": "6.7",
-  "data": "20/11/2026",
-  "titulo": "Mercado mais justo, metas que pagam e craques que evoluem durante o ano",
+  "versao": "6.8",
+  "data": "05/12/2026",
+  "titulo": "Séries C e D, caixa único e jogo melhor no celular",
   "itens": [
-    "Ofertas pelos seus jogadores: quem não é rival paga de 80% a 100% do valor; o rival direto (mesma divisão, até 4 posições de distância na tabela) paga de 100% a 125%. Vale para leilão, propostas e preço fixo.",
-    "Meta da diretoria: a conservadora garante mais verba para contratar agora; a ousada paga o maior prêmio no fim da temporada se for cumprida.",
-    "Base: o investimento é escolhido logo depois da meta e pago de uma vez. Garotos só sobem ao profissional a partir dos 17 anos, e a tela Base mostra quanto cada um evoluiu.",
-    "Evolução ao longo do ano: a força dos jogadores pode subir a qualquer rodada do Brasileirão, um pouco mais para quem está em boa fase e jogando em sequência. Na base, o garoto evolui mais quando o time principal vai bem.",
-    "Mercado: o preço virou uma incógnita (raramente um clube qualquer paga até 125%); propostas do exterior pagam de 125% a 150% e podem chegar também por um bom titular ou uma joia da base.",
-    "Jogo evolutivo: a cada temporada os garotos que chegam às bases nascem um pouco melhores, e o nível do futebol continua subindo ao longo da carreira (os estrangeiros acompanham).",
-    "Ícones: a partir da 2ª temporada, um garoto lendário da base pode nascer com o nome de um craque histórico.",
-    "Bola de Ouro um pouco menos para zagueiros e laterais, e goleiros agora podem ganhar (raro, cerca de 2% das vezes); clubes da IA ampliam o estádio quando vão bem nas duas últimas temporadas.",
-    "Correções: a verba de contratação do topo, a barra e o mínimo de salários em Finanças agora mudam juntos, na hora. Nova tela Novidades em Informações do jogo."
+    "Séries C e D: 20 clubes na C e 96 na D, com os nomes reais de 2026 (os elencos ainda são gerados pelo jogo). Dá para começar a carreira em qualquer uma das quatro séries, os jogos da C e da D passam junto no placar ao vivo e as propostas de emprego também vêm desses clubes.",
+    "Acesso e rebaixamento nas quatro séries: caem 4 da Série B para a C; na C, os 2 últimos caem direto e o 15º ao 18º jogam um playoff contra clubes da D nas 2 últimas rodadas. A Copa do Brasil passa a ter 64 clubes.",
+    "Caixa único: o caixa é a sua verba. Contratações e salários saem dele, vendas e prêmios entram nele, e a sobra fica para a temporada seguinte. Ao aceitar a meta, o piso da diretoria entra no caixa como dinheiro novo.",
+    "Caixa no vermelho: aparece um aviso e a diretoria perde confiança a cada rodada. Se a diretoria ou a torcida chegar a zero, o técnico é demitido na hora.",
+    "Calendário com mando equilibrado: casa e fora se alternam, com no máximo 2 jogos seguidos no mesmo mando em cada competição.",
+    "Central de clubes (menu Equipes): abra qualquer clube e veja elenco, base e quem está à venda. Em qualquer jogador: Fazer oferta, Pedir empréstimo ou Acompanhar.",
+    "Os clubes da IA também usam empréstimos: pegam jogadores uns dos outros, mandam garotos para ganhar rodagem e podem pedir um reserva seu (você decide se empresta).",
+    "Celular: botão grande de Pausar / substituir, e tocar na sua partida abre a escalação. Na pausa, toque em quem sai e em quem entra e a troca é feita. Mercado no celular: um cartão por jogador. Barra de menus embaixo também no celular deitado.",
+    "Pacotes de times da comunidade (Editar equipes › Importar pacote), Hall de ícones no Histórico e a nova tela Sobre o projeto.",
+    "Mais rápido e mais leve: a virada de temporada caiu de até 90 segundos para cerca de 3 (no computador), cada rodada ficou cerca de 40% mais rápida e os saves ficam comprimidos, com mais espaço. Exportar carreira gera um arquivo até 7 vezes menor, e Carregar jogo ganhou Exportar todas. As carreiras antigas continuam abrindo, mas sem as Séries C e D: para jogá-las, comece uma carreira nova."
   ],
-  "build": "0e88ee6e5068"
+  "build": "e5ac13598dd6"
 }

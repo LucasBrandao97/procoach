@@ -23,7 +23,8 @@ Quando houver novidades, uma janelinha mostra o resumo do que mudou.
 O jogo guarda as carreiras no próprio navegador. Para fazer backup ou levar de um aparelho para outro:
 
 - **Exportar:** em *Carregar jogo*, toque em **Exportar** ao lado da carreira (ou em Configurações > Exportar carreira) e depois em **Baixar arquivo**.
-- **Importar:** em *Carregar jogo* (ou em Configurações), toque em **Importar carreira** e escolha o arquivo `.json`.
+- **Exportar todas:** em *Carregar jogo*, **Exportar todas** junta todas as carreiras do navegador num arquivo só (bom para trocar de aparelho).
+- **Importar:** em *Carregar jogo* (ou em Configurações), toque em **Importar carreira** e escolha o arquivo `.json` (desde a 6.8 o arquivo sai comprimido, até 7 vezes menor; os arquivos antigos continuam valendo).
 
 Limpar os dados do navegador apaga as carreiras. Exporte antes.
 
