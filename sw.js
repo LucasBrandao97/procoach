@@ -1,4 +1,4 @@
-// ProCoach Football · guarda o jogo para uso offline.
+// ProCoach Football · guarda o jogo para uso offline. (6.9: S2 e S3 da análise de código)
 // Estratégia: com internet, sempre busca a versão nova (e guarda uma cópia); sem internet, usa a cópia guardada.
 const CACHE = 'procoach-v1';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
@@ -9,7 +9,8 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(
-    caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    // 6.9 (S2): só apaga caches antigos do próprio ProCoach (procoach-…), nunca os de outras páginas do mesmo endereço
+    caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k.indexOf('procoach-') === 0).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -34,6 +35,9 @@ self.addEventListener('fetch', e => {
     fetch(req).then(r => {
       if (r && r.ok) { const cp = r.clone(); caches.open(CACHE).then(c => c.put(req, cp)); }
       return r;
-    }).catch(() => caches.match(req).then(hit => hit || (req.mode === 'navigate' ? caches.match('index.html') : undefined)))
+    }).catch(() => caches.match(req)
+      .then(hit => hit || (req.mode === 'navigate' ? caches.match('index.html') : undefined))
+      // 6.9 (S3): sem rede e sem cópia guardada, devolve um erro de rede válido (antes devolvia nada)
+      .then(r => r || Response.error()))
   );
 });

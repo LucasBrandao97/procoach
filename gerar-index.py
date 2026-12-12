@@ -83,8 +83,14 @@ TAIL = r'''
     (nov.itens||[]).forEach(function(t){var li=el('li','margin-bottom:8px',t);ul.appendChild(li)});
     cx.appendChild(ul);
     var b=el('button','flex:none;display:block;width:100%;min-height:46px;margin-top:12px;border:0;border-radius:10px;background:#F2C230;color:#14201A;font-size:16px;font-weight:700;cursor:pointer','Entendi');
-    b.onclick=function(){ls(CHAVE,nov.versao);fundo.remove()};
+    // 6.9 (S5): foco no "Entendi" ao abrir e Esc fecha (como o Entendi)
+    function fechar(){ls(CHAVE,nov.versao);document.removeEventListener('keydown',tecla,true);fundo.remove()}
+    function tecla(ev){if(ev.key==='Escape'||ev.key==='Esc'){ev.preventDefault();ev.stopPropagation();fechar()}}
+    b.onclick=fechar;
+    fundo.setAttribute('aria-label',nov.titulo||'Novidades');
     cx.appendChild(b);fundo.appendChild(cx);document.body.appendChild(fundo);
+    document.addEventListener('keydown',tecla,true);
+    try{b.focus({preventScroll:true})}catch(e){b.focus()}
   }
 
   // B: faixa "Nova versão disponível"
@@ -96,9 +102,17 @@ TAIL = r'''
     faixa.setAttribute('role','status');
     faixa.appendChild(el('span','flex:1','Nova versão disponível.'));
     var a=el('button','min-height:40px;border:0;border-radius:8px;background:#14201A;color:#F2C230;font-weight:700;padding:0 14px;cursor:pointer','Atualizar');
-    a.onclick=function(){location.reload()};
+    // 6.9 (S1): com partida em andamento, pede confirmação; depois grava a carreira e espera a gravação terminar (até 5 s) antes de recarregar
+    var conf=false;
+    a.onclick=function(){
+      var emp=false;try{emp=!!(window.procoachEmPartida&&window.procoachEmPartida())}catch(e){}
+      if(emp&&!conf){conf=true;faixa.firstChild.textContent='Há uma partida em andamento: atualizar agora recomeça a data. Atualizar mesmo?';a.textContent='Sim, atualizar';return}
+      a.disabled=true;a.textContent='Salvando…';
+      var g=null;try{g=window.procoachSalvar?window.procoachSalvar():null}catch(e){}
+      Promise.race([Promise.resolve(g).catch(function(){}),new Promise(function(r){setTimeout(r,5000)})]).then(function(){location.reload()});
+    };
     var d=el('button','min-height:40px;border:0;border-radius:8px;background:transparent;color:#14201A;font-weight:600;padding:0 8px;cursor:pointer','Depois');
-    d.onclick=function(){faixa.remove();faixa=null;adiado=Date.now()};
+    d.onclick=function(){faixa.remove();faixa=null;conf=false;adiado=Date.now()};
     faixa.appendChild(a);faixa.appendChild(d);document.body.appendChild(faixa);
   }
   var adiado=0;

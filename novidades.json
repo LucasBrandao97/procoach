@@ -1,18 +1,20 @@
 {
-  "versao": "6.8",
-  "data": "05/12/2026",
-  "titulo": "Séries C e D, caixa único e jogo melhor no celular",
+  "versao": "6.9",
+  "data": "12/12/2026",
+  "titulo": "Europa: ligas, divisões de baixo, Champions e Europa League",
   "itens": [
-    "Séries C e D: 20 clubes na C e 96 na D, com os nomes reais de 2026 (os elencos ainda são gerados pelo jogo). Dá para começar a carreira em qualquer uma das quatro séries, os jogos da C e da D passam junto no placar ao vivo e as propostas de emprego também vêm desses clubes.",
-    "Acesso e rebaixamento nas quatro séries: caem 4 da Série B para a C; na C, os 2 últimos caem direto e o 15º ao 18º jogam um playoff contra clubes da D nas 2 últimas rodadas. A Copa do Brasil passa a ter 64 clubes.",
-    "Caixa único: o caixa é a sua verba. Contratações e salários saem dele, vendas e prêmios entram nele, e a sobra fica para a temporada seguinte. Ao aceitar a meta, o piso da diretoria entra no caixa como dinheiro novo.",
-    "Caixa no vermelho: aparece um aviso e a diretoria perde confiança a cada rodada. Se a diretoria ou a torcida chegar a zero, o técnico é demitido na hora.",
-    "Calendário com mando equilibrado: casa e fora se alternam, com no máximo 2 jogos seguidos no mesmo mando em cada competição.",
-    "Central de clubes (menu Equipes): abra qualquer clube e veja elenco, base e quem está à venda. Em qualquer jogador: Fazer oferta, Pedir empréstimo ou Acompanhar.",
-    "Os clubes da IA também usam empréstimos: pegam jogadores uns dos outros, mandam garotos para ganhar rodagem e podem pedir um reserva seu (você decide se empresta).",
-    "Celular: botão grande de Pausar / substituir, e tocar na sua partida abre a escalação. Na pausa, toque em quem sai e em quem entra e a troca é feita. Mercado no celular: um cartão por jogador. Barra de menus embaixo também no celular deitado.",
-    "Pacotes de times da comunidade (Editar equipes › Importar pacote), Hall de ícones no Histórico e a nova tela Sobre o projeto.",
-    "Mais rápido e mais leve: a virada de temporada caiu de até 90 segundos para cerca de 3 (no computador), cada rodada ficou cerca de 40% mais rápida e os saves ficam comprimidos, com mais espaço. Exportar carreira gera um arquivo até 7 vezes menor, e Carregar jogo ganhou Exportar todas. As carreiras antigas continuam abrindo, mas sem as Séries C e D: para jogá-las, comece uma carreira nova."
+    "Europa: Premier League, LaLiga, Serie A italiana, Bundesliga e Ligue 1, com os clubes reais de 2026/27, e as divisões de baixo (Championship, League One e League Two; 2. Bundesliga e 3. Liga; LaLiga 2, Serie B italiana e Ligue 2), jogando junto com o Brasileirão. Os elencos ainda são gerados pelo jogo.",
+    "Acesso e rebaixamento com as regras de cada país: playoffs de acesso, playout na Serie B italiana e playoffs entre divisões na Alemanha e na França. Abaixo da última divisão fica uma reserva de 4 clubes: quem cai troca de lugar com quem sobe, por sorteio.",
+    "Técnico na Europa: comece num clube europeu de qualquer divisão (Novo jogo › Liga: Europa) ou receba uma sondagem da Europa treinando um grande da Série A. Se o seu clube cair para a reserva, você não é demitido: fica a temporada sem jogos, recebe propostas e volta se o clube for sorteado.",
+    "Champions League e Europa League de verdade: fase de liga com 36 clubes, playoffs, mata-mata de ida e volta e final em campo neutro. As vagas saem da tabela e da campanha de cada país, e entram 26 clubes de fora das grandes ligas (Benfica, Ajax, Celtic, Salzburg e outros). Na Europa, você joga as copas ao vivo, os prêmios caem no caixa e o campeão vai ao Mundial.",
+    "Técnicos com estilo de gestão: cada técnico do computador tem um de 22 modelos (do Galáctico, raríssimo, ao Pão-duro), que decide como o clube gasta. Trocou o técnico, muda o jeito do clube. Veja na Central de clubes.",
+    "Dinheiro é problema só seu: os clubes do computador não têm mais caixa. Cada técnico recebe um orçamento medido em titulares do próprio elenco, e quem estoura o orçamento e fica abaixo da meta costuma cair no fim da temporada.",
+    "Mercado entre continentes: o craque brasileiro vendido ao exterior vai para um clube europeu de verdade, e o exterior também faz propostas aos clubes do computador. Os clubes estrangeiros sem liga ganham técnico e mercado, mas nunca passam dos clubes que jogam liga.",
+    "Jogo mais leve: ligas e copas sem técnico humano usam uma partida instantânea, com os mesmos resultados em média. E toda carreira nova começa com as forças um pouco diferentes (mais nos jogadores comuns, quase nada nos craques).",
+    "Metas do patrocinador: as de fase (Copa do Brasil e as fases da Série D) são pagas na hora em que você cumpre, com aviso; as de colocação, no fim da temporada. Finanças ganhou a linha Metas do patrocinador.",
+    "Propostas com cor: o valor fica vermelho abaixo do valor de mercado e verde acima de 125%; o pedido de empréstimo vem em azul, para não confundir com venda.",
+    "Central de clubes mostra as características dos jogadores também na janela; o Histórico ganhou os campeões das Séries C e D, e o Ranking de clubes mostra os títulos em colunas.",
+    "Saves mais seguros: Configurações mostram se o armazenamento do navegador está protegido, o botão Atualizar grava a carreira antes de recarregar e um salário muito acima do pedido pede confirmação. As carreiras da 6.8 continuam abrindo e ganham a Europa na próxima virada de temporada."
   ],
-  "build": "9441739a4024"
+  "build": "22829b047467"
 }
