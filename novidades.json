@@ -1,20 +1,12 @@
 {
-  "versao": "6.9",
-  "data": "12/12/2026",
-  "titulo": "Europa: ligas, divisões de baixo, Champions e Europa League",
+  "versao": "6.10",
+  "data": "13/12/2026",
+  "titulo": "Bandeiras, ex-jogadores técnicos e sons novos",
   "itens": [
-    "Europa: Premier League, LaLiga, Serie A italiana, Bundesliga e Ligue 1, com os clubes reais de 2026/27, e as divisões de baixo (Championship, League One e League Two; 2. Bundesliga e 3. Liga; LaLiga 2, Serie B italiana e Ligue 2), jogando junto com o Brasileirão. Os elencos ainda são gerados pelo jogo.",
-    "Acesso e rebaixamento com as regras de cada país: playoffs de acesso, playout na Serie B italiana e playoffs entre divisões na Alemanha e na França. Abaixo da última divisão fica uma reserva de 4 clubes: quem cai troca de lugar com quem sobe, por sorteio.",
-    "Técnico na Europa: comece num clube europeu de qualquer divisão (Novo jogo › Liga: Europa) ou receba uma sondagem da Europa treinando um grande da Série A. Se o seu clube cair para a reserva, você não é demitido: fica a temporada sem jogos, recebe propostas e volta se o clube for sorteado.",
-    "Champions League e Europa League de verdade: fase de liga com 36 clubes, playoffs, mata-mata de ida e volta e final em campo neutro. As vagas saem da tabela e da campanha de cada país, e entram 26 clubes de fora das grandes ligas (Benfica, Ajax, Celtic, Salzburg e outros). Na Europa, você joga as copas ao vivo, os prêmios caem no caixa e o campeão vai ao Mundial.",
-    "Técnicos com estilo de gestão: cada técnico do computador tem um de 22 modelos (do Galáctico, raríssimo, ao Pão-duro), que decide como o clube gasta. Trocou o técnico, muda o jeito do clube. Veja na Central de clubes.",
-    "Dinheiro é problema só seu: os clubes do computador não têm mais caixa. Cada técnico recebe um orçamento medido em titulares do próprio elenco, e quem estoura o orçamento e fica abaixo da meta costuma cair no fim da temporada.",
-    "Mercado entre continentes: o craque brasileiro vendido ao exterior vai para um clube europeu de verdade, e o exterior também faz propostas aos clubes do computador. Os clubes estrangeiros sem liga ganham técnico e mercado, mas nunca passam dos clubes que jogam liga.",
-    "Jogo mais leve: ligas e copas sem técnico humano usam uma partida instantânea, com os mesmos resultados em média. E toda carreira nova começa com as forças um pouco diferentes (mais nos jogadores comuns, quase nada nos craques).",
-    "Metas do patrocinador: as de fase (Copa do Brasil e as fases da Série D) são pagas na hora em que você cumpre, com aviso; as de colocação, no fim da temporada. Finanças ganhou a linha Metas do patrocinador.",
-    "Propostas com cor: o valor fica vermelho abaixo do valor de mercado e verde acima de 125%; o pedido de empréstimo vem em azul, para não confundir com venda.",
-    "Central de clubes mostra as características dos jogadores também na janela; o Histórico ganhou os campeões das Séries C e D, e o Ranking de clubes mostra os títulos em colunas.",
-    "Saves mais seguros: Configurações mostram se o armazenamento do navegador está protegido, o botão Atualizar grava a carreira antes de recarregar e um salário muito acima do pedido pede confirmação. As carreiras da 6.8 continuam abrindo e ganham a Europa na próxima virada de temporada."
+    "Novo jogo com cartões: escolha com um toque se cada técnico começa no Brasil ou na Europa.",
+    "Bandeiras no lugar da sigla do país, nas listas, nas fichas e na Central de clubes.",
+    "Ex-jogadores viram técnicos: quem se aposenta pode voltar como técnico, com prestígio pelo que jogou; os craques chegam disputados (marca ex-jogador na Central).",
+    "Sons novos no jogo ao vivo: gol sofrido, cartão vermelho, contusão e apito final."
   ],
-  "build": "22829b047467"
+  "build": "5ccd7528e576"
 }
