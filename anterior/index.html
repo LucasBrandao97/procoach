@@ -105,10 +105,89 @@ const REAL=[["FLA","G","Agustín Rossi","ARG",31,80,80,["ref","lid"]],["FLA","G"
     buscar().then(function(n){if(n&&n.build&&n.build!==meu)mostrarFaixa()});
   }
 
+  // D (15/12/2026): tutorial "Como instalar" e "Levar a carreira" (Exportar/Importar)
+  var CH_INST='procoach-instalar-visto',CH_APP='procoach-app-dica-vista';
+  var ehApp=false;try{ehApp=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true}catch(e){}
+  var ua=navigator.userAgent||'';
+  var ehIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  var ehAndroid=/Android/.test(ua);
+  var pedido=null;
+  window.addEventListener('beforeinstallprompt',function(ev){ev.preventDefault();pedido=ev;var b=document.getElementById('pc-inst-agora');if(b)b.style.display='block'});
+  window.addEventListener('appinstalled',function(){pedido=null;ls(CH_INST,'1');var b=document.getElementById('pc-inst-agora');if(b)b.style.display='none'});
+  var TUT={
+    android:{t:'Android',passos:[
+      'Abra o link no <b>Chrome</b>.',
+      'Se aparecer o botão <b>Instalar agora</b> aqui embaixo, toque nele e confirme. Pronto!',
+      'Se não aparecer: toque no menu <b>⋮</b> (três pontinhos, no canto de cima) e escolha <b>Instalar app</b> (ou <b>Adicionar à tela inicial</b>) e confirme.',
+      'O ícone do ProCoach aparece na tela inicial. Abra por ele: o jogo ocupa a tela toda e funciona mesmo sem internet depois da 1ª vez.'],
+      nota:'No Android, o app e o Chrome usam as <b>mesmas carreiras</b>: não precisa levar nada.'},
+    iphone:{t:'iPhone',passos:[
+      'Abra o link no <b>Safari</b> (em outros navegadores o caminho muda).',
+      'Toque em <b>Compartilhar</b> (o quadrado com a setinha para cima, na barra de baixo; no iPad, em cima).',
+      'Role a lista e toque em <b>Adicionar à Tela de Início</b>.',
+      'Toque em <b>Adicionar</b>. O ícone do ProCoach aparece na Tela de Início: abra o jogo sempre por ele.'],
+      nota:'⚠️ No iPhone, o app instalado guarda as carreiras <b>separadas</b> das do Safari. Se você já tem uma carreira no Safari, veja a aba <b>Levar a carreira</b>.'},
+    levar:{t:'Levar a carreira',passos:[
+      '<b>No Safari</b> (onde a carreira está): no menu inicial, toque em <b>Carregar jogo</b> e em <b>Exportar</b> na carreira (ou <b>Exportar todas</b>). Com a carreira aberta, também dá em <b>Configurações › Exportar carreira</b>.',
+      'Toque em <b>Baixar arquivo</b>. O iPhone guarda o arquivo no app <b>Arquivos</b>, na pasta <b>Downloads</b>. Se o arquivo não aparecer, use <b>Copiar texto</b>.',
+      '<b>Abra o ProCoach pelo ícone</b> da Tela de Início, toque em <b>Carregar jogo › Importar carreira de arquivo</b> e escolha o arquivo em <b>Arquivos › Downloads</b>. Se você copiou o texto, cole no campo de texto da mesma tela e toque em <b>Importar texto</b>.',
+      'A carreira entra como uma carreira nova na lista. A do Safari continua lá (pode apagar depois, em Carregar jogo).'],
+      nota:'Dica: exporte de vez em quando também como cópia de segurança. Se o histórico do navegador for apagado, as carreiras guardadas nele somem.'}
+  };
+  function tutorial(aba,depois){
+    if(document.getElementById('pc-inst'))return;
+    var fundo=el('div','position:fixed;inset:0;z-index:99998;background:rgba(5,10,18,.72);display:flex;align-items:center;justify-content:center;padding:16px;padding-top:max(16px,env(safe-area-inset-top));padding-bottom:max(16px,env(safe-area-inset-bottom));font-family:Barlow,system-ui,sans-serif');
+    fundo.id='pc-inst';fundo.setAttribute('role','dialog');fundo.setAttribute('aria-modal','true');fundo.setAttribute('aria-label','Como instalar o ProCoach');
+    var cx=el('div','max-width:440px;width:100%;max-height:88vh;max-height:88dvh;display:flex;flex-direction:column;background:#0E1A2B;color:#E6EDF7;border:1px solid #2A4366;border-radius:14px;padding:18px 16px 12px;box-shadow:0 12px 40px rgba(0,0,0,.5)');
+    cx.appendChild(el('div','flex:none;font-family:\'Barlow Condensed\',Barlow,system-ui,sans-serif;font-size:22px;font-weight:700;color:#F2C230;margin-bottom:2px','Instale o ProCoach no celular'));
+    cx.appendChild(el('div','flex:none;font-size:13px;color:#8FA3BF;margin-bottom:10px','Vira um app na tela inicial: abre em tela cheia e joga até sem internet.'));
+    var abas=el('div','flex:none;display:flex;gap:6px;margin-bottom:10px');
+    var corpo=el('div','flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;font-size:15px;line-height:1.45;padding-right:4px');
+    var btns={};
+    function mostra(k){
+      Object.keys(btns).forEach(function(x){var on=x===k;btns[x].style.background=on?'#F2C230':'transparent';btns[x].style.color=on?'#14201A':'#E6EDF7';btns[x].setAttribute('aria-selected',on?'true':'false')});
+      var d=TUT[k];corpo.innerHTML='';var ol=el('ol','margin:0;padding:0 0 0 22px');
+      d.passos.forEach(function(p){var li=el('li','margin-bottom:9px');li.innerHTML=p;ol.appendChild(li)});corpo.appendChild(ol);
+      if(k==='android'){var bi=el('button','display:'+(pedido?'block':'none')+';width:100%;min-height:44px;margin:4px 0 10px;border:0;border-radius:10px;background:#2E9E5B;color:#fff;font-size:16px;font-weight:700;cursor:pointer','Instalar agora');
+        bi.id='pc-inst-agora';bi.onclick=function(){if(!pedido)return;pedido.prompt();var p=pedido;pedido=null;bi.style.display='none';try{p.userChoice.then(function(r){if(r&&r.outcome==='accepted')ls(CH_INST,'1')}).catch(function(){})}catch(e){}};corpo.appendChild(bi)}
+      var n=el('div','margin-top:6px;padding:10px 12px;border-radius:10px;background:#13243A;font-size:14px;color:#CFDAEA');n.innerHTML=d.nota;corpo.appendChild(n);
+      if(k!=='levar')corpo.appendChild(el('div','margin-top:10px;font-size:13px;color:#8FA3BF','No computador (Chrome ou Edge): use o ícone de instalar na barra de endereço.'));
+    }
+    ['android','iphone','levar'].forEach(function(k){var b=el('button','flex:1;min-height:38px;border:1px solid #2A4366;border-radius:9px;background:transparent;color:#E6EDF7;font-size:14px;font-weight:700;cursor:pointer',TUT[k].t);
+      b.setAttribute('role','tab');b.onclick=function(){mostra(k)};btns[k]=b;abas.appendChild(b)});
+    cx.appendChild(abas);cx.appendChild(corpo);
+    var ok=el('button','flex:none;display:block;width:100%;min-height:46px;margin-top:12px;border:0;border-radius:10px;background:#F2C230;color:#14201A;font-size:16px;font-weight:700;cursor:pointer','Entendi');
+    function fechar(){ls(CH_INST,'1');document.removeEventListener('keydown',tecla,true);fundo.remove();if(depois)depois()}
+    function tecla(ev){if(ev.key==='Escape'||ev.key==='Esc'){ev.preventDefault();ev.stopPropagation();fechar()}}
+    ok.onclick=fechar;cx.appendChild(ok);fundo.appendChild(cx);document.body.appendChild(fundo);
+    document.addEventListener('keydown',tecla,true);
+    mostra(aba||(ehIOS?'iphone':'android'));
+    try{ok.focus({preventScroll:true})}catch(e){ok.focus()}
+  }
+  window.procoachComoInstalar=tutorial;
+  // botão no menu inicial do jogo (o menu é redesenhado pelo jogo: o observador põe o botão de volta)
+  function botaoMenu(){
+    var m=document.querySelector('.menu-btns');if(!m||m.querySelector('#pc-inst-menu'))return;
+    var b=document.createElement('button');b.className='mbtn';b.id='pc-inst-menu';b.type='button';
+    b.textContent=ehApp?'Levar carreira':'Como instalar o app';
+    b.onclick=function(ev){ev.stopPropagation();tutorial(ehApp?'levar':null)};
+    m.appendChild(b);
+  }
+  var agendado=false;
+  function observar(){try{new MutationObserver(function(){if(agendado)return;agendado=true;requestAnimationFrame(function(){agendado=false;botaoMenu()})}).observe(document.body,{childList:true,subtree:true})}catch(e){}botaoMenu()}
+
   window.addEventListener('load',function(){
+    observar();
     setTimeout(function(){
       buscar().then(function(n){
-        if(n&&n.build&&meu&&n.build!==meu)mostrarFaixa(); else popup(n);
+        if(n&&n.build&&meu&&n.build!==meu){mostrarFaixa();return}
+        if(!ehApp&&!ls(CH_INST)){
+          // 1ª visita pelo navegador: o tutorial primeiro; quem nunca viu nota de versão não recebe a nota (é novo); quem já viu, recebe depois
+          var novo=!ls(CHAVE);if(novo&&n&&n.versao)ls(CHAVE,n.versao);
+          tutorial(null,novo?null:function(){popup(n)});return;
+        }
+        if(ehApp&&ehIOS&&!ls(CH_APP)){ls(CH_APP,'1');tutorial('levar',function(){popup(n)});return}
+        popup(n);
       });
     },800);
     document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')conferir()});
