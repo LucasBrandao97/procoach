@@ -1,14 +1,17 @@
 {
-  "versao": "6.10.1",
-  "data": "15/12/2026",
-  "titulo": "Lesões",
+  "versao": "6.10.2",
+  "data": "20/12/2026",
+  "titulo": "Visual novo",
   "itens": [
-    "Lesão no seu time durante o jogo: a partida para na hora e toca o som da contusão.",
-    "Lesão comum (leve ou média): você decide se troca ou deixa o jogador no sacrifício (pode piorar).",
-    "Lesão grave: a troca é obrigatória; você escolhe quem entra.",
-    "Pular: o jogo segue sem parar e sem sons de lance (só o apito final); as trocas ficam por conta do auxiliar.",
-    "Som da contusão mais curto.",
-    "Correções: notícia da colocação nas ligas europeias e texto do selo no manual."
+    "Visual novo em todo o jogo: tema Claro, Escuro ou Automático (em Configurações), janelas no mesmo molde, com fundos temáticos e ícones no lugar de textos longos. As explicações foram para o Guia do jogo.",
+    "O Painel virou uma faixa de resumo embaixo do menu, com posição, próximo jogo, energia e as barras de Diretoria, Torcida e Prestígio (com alerta e sirene quando o cargo corre risco), e um rodapé com a última notícia. O jogo abre no Elenco, e os menus foram reorganizados: Clube = Finanças + Sala de troféus; Histórico e Artilharia e prêmios ficam dentro de Tabelas.",
+    "Súmula de 23: cada jogo leva 11 titulares e 12 no banco, e só quem está no banco pode entrar. Você monta o banco na Prancheta (dá para arrastar e soltar) ou deixa o jogo montar.",
+    "Selos por pontos de premiação: Craque (estrela amarela) com 2 pontos, Supercraque (vermelha) com 7 e o novo Top mundial (branca e dourada) com 14. Cada Seleção do campeonato vale 1 ponto, Bola de Ouro e Chuteira de Ouro valem 2, Revelação vale 1 e Luva de Ouro vale 0,25.",
+    "Elenco, Base e Mercado redesenhados: o elenco dividido em Titulares · Banco · Fora da súmula, a coluna Evolução (quanto a força mudou na temporada), busca por nome no Mercado, oferta já preenchida com o preço pedido e \"Pede no contrato\" no salário.",
+    "Clube e Tabelas: Finanças com o medidor da meta, ilustrações do CT, do departamento médico e do estádio em cada nível, Sala de troféus por divisão, Tabelas por país e divisão, Artilharia com pódio e o novo Ranking mundial de clubes, que soma todas as temporadas.",
+    "Janelas: propostas, empréstimos, leilão, coletiva e metas do patrocinador num molde só, com Ver elenco do clube comprador; aviso da janela de transferências com a linha do tempo das 38 rodadas; Balanço da temporada novo.",
+    "Partida: barra do jogo ao vivo com \"Pausar e mexer no time\" e os contadores de trocas e de pausas. Na pausa, os três botões ficam sempre à vista, e a troca programada aparece numa linha só. Resultados mostram o seu jogo no topo, com busca e filtros, e o Mundial ganhou chaveamento.",
+    "As carreiras da 6.10.1 continuam abrindo, e o Ranking de clubes aproveita o histórico que elas já guardam."
   ],
-  "build": "62445ad0dcac"
+  "build": "77d09f22e3ad"
 }
