@@ -1,14 +1,22 @@
 {
-  "versao": "6.10.6",
+  "versao": "6.10.7",
   "data": "22/12/2026",
-  "titulo": "Posições livres",
+  "titulo": "Negociação e descanso",
   "itens": [
-    "Posições livres na Prancheta: arraste o jogador para qualquer ponto do campo, ou toque nele e depois na zona. Cada zona mostra quanto ele perde ali.",
-    "Minhas escalações: salve até 5 times por clube, com nome, e troque com um toque. Cada uma guarda o desenho, o estilo, a marcação, a postura, o capitão, os cobradores, os 11 e o banco.",
-    "Na pausa e no intervalo, a Prancheta abre direto: mude posições e formação sem gastar troca. A lista de antes fica a um toque.",
-    "Na escalação manual, lesionado ou suspenso deixa a vaga vazia, com aviso, e o jogo só começa com os 11. Um botão completa a vaga.",
-    "Correção: ícone no aviso de troca programada cancelada.",
-    "As carreiras da 6.10.5 continuam abrindo."
+    "Contraproponha: peça mais nas propostas que receber, com o risco de o clube desistir.",
+    "Empréstimo curto, médio ou longo. Faça oferta por quem você pegou emprestado e peça de volta quem você emprestou.",
+    "Descanso: quem fica 7 dias sem jogar recupera mais energia e se machuca menos. A lua mostra quem está descansado.",
+    "Confiança: perder a meta do patrocinador irrita a diretoria, e ser eliminado das copas irrita a torcida.",
+    "Fama: é o novo nome do prestígio do clube. Quanto maior a fama, mais caro o ingresso do seu estádio.",
+    "Prancheta: vaga nova de meio-campista (MC), com o meia mais adiantado.",
+    "Histórico novo, com escudos e bandeiras. Toque em \"Ver o time\" para ver a seleção do campeonato no campo.",
+    "Proposta para o técnico com tela nova, e \"Ver elenco\" também nas propostas do exterior.",
+    "Toque no nome de um clube nas tabelas para abrir a ficha dele.",
+    "Veja o relato de outras partidas, durante a rodada e nos Resultados. Escolha se quer ver as ligas sem times humanos.",
+    "Renomeie os jogadores da Base. A Revelação agora só se ganha uma vez.",
+    "Auxiliar mais simples: faz menos trocas e deixa as decisões para você. Carreira nova começa em Ultra rápida e parando sempre no intervalo.",
+    "Nos Resultados, a barra de espaço ou a seta para a direita continua.",
+    "As carreiras da 6.10.6 continuam abrindo."
   ],
-  "build": "80228f791318"
+  "build": "a5c8b20a429b"
 }
