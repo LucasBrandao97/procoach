@@ -1,17 +1,17 @@
 {
-  "versao": "6.10.3",
-  "data": "21/12/2026",
-  "titulo": "Correções",
+  "versao": "6.10.4",
+  "data": "22/12/2026",
+  "titulo": "Telas novas e torcida no estádio",
   "itens": [
-    "Salvamento mais seguro: se falhar, o jogo tenta de novo e avisa sempre.",
-    "Com 8 carreiras guardadas, o jogo avisa em vez de apagar a mais antiga.",
-    "Apagar carreira e dispensar garoto da base pedem confirmação.",
-    "Aviso quando a mesma carreira é salva em outra aba ou no app.",
-    "Lesão grave: a troca não pode mais ser pulada, e no celular dá para escolher o reserva mesmo com trocas programadas. No sacrifício, a chance de piorar varia e não aparece mais.",
-    "Modo hardcore: tela de Fim de carreira; com mais de um técnico, os outros continuam.",
-    "Vender por preço fixo: a chance mostrada agora é a real.",
-    "Ajustes nos Resultados, na Prancheta e nas trocas programadas.",
-    "As carreiras da 6.10.2 continuam abrindo."
+    "Torcida e estádio: a confiança da torcida agora mexe de verdade no público e na renda. Com a torcida em 100, vai 30% mais gente; em 0, 45% menos.",
+    "Novo jogo: ninguém começa com clube definido. Escolha o clube ou toque em Sortear: a surpresa aparece quando a temporada começa, e dá para sortear em qualquer divisão.",
+    "Patrocínio e Categoria de Base com visual novo. No patrocínio, o total possível fica em destaque e a carta Conservadora tem sempre o maior valor fixo. Na base, cada nível mostra quanto melhora os garotos.",
+    "Ficha do clube: cabeçalho fino e uma linha por jogador, para ver o elenco quase todo de uma vez. Títulos, técnico e temporadas ficam na aba Clube e títulos.",
+    "Elenco numa lista só, por posição. Selos no lugar de textos: V à venda, E o clube empresta, B veio da base.",
+    "Ficha do jogador com as características por extenso e o estilo que cada uma ajuda.",
+    "Agenda com casa e fora em coluna própria; as fases da Copa que você ainda não alcançou aparecem como \"A definir\". O resumo mostra a posição do próximo adversário.",
+    "No computador, a seta para a direita pula para o intervalo ou para o fim do jogo.",
+    "Ajustes: cartões da Prancheta sem encostar um no outro, escudos com contorno e datas da Copa e da Libertadores que caíam no mesmo dia. As carreiras da 6.10.3 continuam abrindo."
   ],
-  "build": "7663f50e282f"
+  "build": "5ebc05bf4466"
 }
