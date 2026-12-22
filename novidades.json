@@ -1,13 +1,14 @@
 {
-  "versao": "6.10.5",
+  "versao": "6.10.6",
   "data": "22/12/2026",
-  "titulo": "Mais finalizações",
+  "titulo": "Posições livres",
   "itens": [
-    "Mais finalizações nas partidas: a estatística agora conta também os chutes para fora, os travados na zaga e as defesas fáceis. Na Série A, a média passa de 3 para 13 por time em cada jogo, perto do futebol de verdade.",
-    "Quem domina a partida chuta mais, e quem está perdendo arrisca mais. Contra um time bem mais forte, espere finalizar bem menos que ele.",
-    "Os gols e os resultados continuam saindo do mesmo jeito: só a estatística ficou mais completa.",
-    "Correção: pênalti chutado para fora não conta mais como finalização no gol.",
-    "As carreiras da 6.10.4 continuam abrindo. Partidas já encerradas ficam com o número antigo."
+    "Posições livres na Prancheta: arraste o jogador para qualquer ponto do campo, ou toque nele e depois na zona. Cada zona mostra quanto ele perde ali.",
+    "Minhas escalações: salve até 5 times por clube, com nome, e troque com um toque. Cada uma guarda o desenho, o estilo, a marcação, a postura, o capitão, os cobradores, os 11 e o banco.",
+    "Na pausa e no intervalo, a Prancheta abre direto: mude posições e formação sem gastar troca. A lista de antes fica a um toque.",
+    "Na escalação manual, lesionado ou suspenso deixa a vaga vazia, com aviso, e o jogo só começa com os 11. Um botão completa a vaga.",
+    "Correção: ícone no aviso de troca programada cancelada.",
+    "As carreiras da 6.10.5 continuam abrindo."
   ],
-  "build": "7992d690668f"
+  "build": "80228f791318"
 }
