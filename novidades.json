@@ -1,22 +1,12 @@
 {
-  "versao": "6.10.7",
+  "versao": "6.10.8",
   "data": "22/12/2026",
-  "titulo": "Negociação e descanso",
+  "titulo": "Prancheta sem limites",
   "itens": [
-    "Contraproponha: peça mais nas propostas que receber, com o risco de o clube desistir.",
-    "Empréstimo curto, médio ou longo. Faça oferta por quem você pegou emprestado e peça de volta quem você emprestou.",
-    "Descanso: quem fica 7 dias sem jogar recupera mais energia e se machuca menos. A lua mostra quem está descansado.",
-    "Confiança: perder a meta do patrocinador irrita a diretoria, e ser eliminado das copas irrita a torcida.",
-    "Fama: é o novo nome do prestígio do clube. Quanto maior a fama, mais caro o ingresso do seu estádio.",
-    "Prancheta: vaga nova de meio-campista (MC), com o meia mais adiantado.",
-    "Histórico novo, com escudos e bandeiras. Toque em \"Ver o time\" para ver a seleção do campeonato no campo.",
-    "Proposta para o técnico com tela nova, e \"Ver elenco\" também nas propostas do exterior.",
-    "Toque no nome de um clube nas tabelas para abrir a ficha dele.",
-    "Veja o relato de outras partidas, durante a rodada e nos Resultados. Escolha se quer ver as ligas sem times humanos.",
-    "Renomeie os jogadores da Base. A Revelação agora só se ganha uma vez.",
-    "Auxiliar mais simples: faz menos trocas e deixa as decisões para você. Carreira nova começa em Ultra rápida e parando sempre no intervalo.",
-    "Nos Resultados, a barra de espaço ou a seta para a direita continua.",
-    "As carreiras da 6.10.6 continuam abrindo."
+    "Prancheta sem limites: só o goleiro é fixo. Leve os 10 de linha para onde quiser, até num 10-0-0.",
+    "O preço vem na força: sem atacantes o time quase não faz gol, sem meio perde a bola, e com poucos atrás a defesa sofre.",
+    "Também de hoje, na 6.10.7: contraproposta, empréstimo longo, descanso, fama e histórico novo. Veja em Informações do jogo › Novidades.",
+    "As carreiras da 6.10.7 continuam abrindo."
   ],
-  "build": "a5c8b20a429b"
+  "build": "555adccadba5"
 }
