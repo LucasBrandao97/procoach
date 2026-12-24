@@ -1,12 +1,18 @@
 {
-  "versao": "6.10.8",
-  "data": "22/12/2026",
-  "titulo": "Prancheta sem limites",
+  "versao": "7.0",
+  "data": "24/12/2026",
+  "titulo": "Versão 7.0",
   "itens": [
-    "Prancheta sem limites: só o goleiro é fixo. Leve os 10 de linha para onde quiser, até num 10-0-0.",
-    "O preço vem na força: sem atacantes o time quase não faz gol, sem meio perde a bola, e com poucos atrás a defesa sofre.",
-    "Também de hoje, na 6.10.7: contraproposta, empréstimo longo, descanso, fama e histórico novo. Veja em Informações do jogo › Novidades.",
-    "As carreiras da 6.10.7 continuam abrindo."
+    "Nova escala de força, com evolução, base, salários e mercado revistos.",
+    "Estaduais dos 27 estados.",
+    "Séries C e D no formato novo.",
+    "Página de Notícias, com rumores, oportunidades e próximo adversário.",
+    "Mercado do mundo: clubes árabes e americanos e olheiros europeus.",
+    "Ícones por país e base nos clubes de fora.",
+    "Escolha do canto em pênaltis e faltas, e disputa de pênaltis mais rápida.",
+    "Estádio, público e renda na tela da partida, além de novas bandeiras.",
+    "Confiança, limite de estrangeiros, negociação e metas da diretoria revistos.",
+    "Correções. Carreiras antigas continuam abrindo, mas parte das novidades só vale em carreira nova."
   ],
-  "build": "555adccadba5"
+  "build": "2445e4022c20"
 }
