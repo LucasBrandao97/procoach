@@ -31,13 +31,14 @@ self.addEventListener('fetch', e => {
     return;
   }
   // jogo e arquivos do site: rede primeiro, cópia guardada se estiver sem sinal
-  e.respondWith(
-    fetch(req).then(r => {
-      if (r && r.ok) { const cp = r.clone(); caches.open(CACHE).then(c => c.put(req, cp)); }
-      return r;
-    }).catch(() => caches.match(req)
-      .then(hit => hit || (req.mode === 'navigate' ? caches.match('index.html') : undefined))
-      // 6.9 (S3): sem rede e sem cópia guardada, devolve um erro de rede válido (antes devolvia nada)
-      .then(r => r || Response.error()))
-  );
+  // 7.1 (M4): sinal fraco = espera até 4 s e abre a cópia guardada; a versão nova continua baixando por trás (waitUntil) e abre na próxima vez
+  const rede = fetch(req);
+  e.waitUntil(rede.then(r => {
+    if (r && r.ok) { const cp = r.clone(); return caches.open(CACHE).then(c => c.put(req, cp)); }
+  }).catch(() => {}));
+  const guardada = caches.match(req).then(h => h || (req.mode === 'navigate' ? caches.match('index.html') : undefined));
+  e.respondWith(guardada.then(h => {
+    const r = rede.catch(() => h || Response.error()); // 6.9 (S3): sem rede e sem cópia, erro de rede válido
+    return h ? Promise.race([r, new Promise(ok => setTimeout(ok, 4000, h))]) : r;
+  }));
 });

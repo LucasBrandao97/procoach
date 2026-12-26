@@ -1,18 +1,19 @@
 {
-  "versao": "7.0",
-  "data": "24/12/2026",
-  "titulo": "Versão 7.0",
+  "versao": "7.1",
+  "data": "25/12/2026",
+  "titulo": "Nova geração",
   "itens": [
-    "Nova escala de força, com evolução, base, salários e mercado revistos.",
-    "Estaduais dos 27 estados.",
-    "Séries C e D no formato novo.",
-    "Página de Notícias, com rumores, oportunidades e próximo adversário.",
-    "Mercado do mundo: clubes árabes e americanos e olheiros europeus.",
-    "Ícones por país e base nos clubes de fora.",
-    "Escolha do canto em pênaltis e faltas, e disputa de pênaltis mais rápida.",
-    "Estádio, público e renda na tela da partida, além de novas bandeiras.",
-    "Confiança, limite de estrangeiros, negociação e metas da diretoria revistos.",
-    "Correções. Carreiras antigas continuam abrindo, mas parte das novidades só vale em carreira nova."
+    "Nova geração de craques: a cada 25 temporadas, os garotos nascem melhores e quem joga cresce mais rápido por 10 temporadas.",
+    "Carreiras longas: os times evoluem um pouco mais depois dos primeiros anos.",
+    "A barra de espaço voltou a funcionar no Pronto.",
+    "Toque duplo não responde mais a janela seguinte sem querer.",
+    "Se acontecer um erro, o jogo avisa e não grava a data pela metade.",
+    "Carreiras longas salvam com mais segurança e menos espera.",
+    "Com 2 ou mais técnicos, \"Ver meu elenco\" abre o clube do dono do jogador.",
+    "Exportar todas as carreiras usa menos memória. O arquivo novo só abre nesta versão ou em mais nova.",
+    "Carreiras e pacotes importados passam por uma conferência.",
+    "Com sinal fraco, o app instalado abre em até 4 segundos.",
+    "As carreiras da 7.0 continuam abrindo."
   ],
-  "build": "2445e4022c20"
+  "build": "483a81c4580d"
 }
